@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0480-sliding-window-median](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/0480-sliding-window-median) |
+| [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1254-number-of-closed-islands) |
 | [1352-product-of-the-last-k-numbers](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -58,12 +59,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0480-sliding-window-median](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/0480-sliding-window-median) |
+| [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Sorting
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -92,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -124,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -132,12 +137,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1254-number-of-closed-islands) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
