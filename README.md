@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3886-sum-of-sortable-integers) |
 ## Greedy
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Backtracking
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3665-twisted-mirror-path-count) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3886-sum-of-sortable-integers) |
@@ -71,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Dynamic Programming
