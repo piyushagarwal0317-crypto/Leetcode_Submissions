@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3665-twisted-mirror-path-count) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3886-sum-of-sortable-integers) |
 ## String
 |  |
