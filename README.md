@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0480-sliding-window-median](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/0480-sliding-window-median) |
 | [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Sorting
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -258,4 +261,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
