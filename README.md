@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0480-sliding-window-median](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/0480-sliding-window-median) |
 | [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/piyushagarwal0317-crypto/Leetcode_Submissions/tree/master/2409-count-days-spent-together) |
